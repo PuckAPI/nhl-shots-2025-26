@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it: Data: PuckAPI, https://puckapi.com/data/shot-data, accessed today's date"
+type: dataset
+title: "NHL Shots 2025-26: Coordinates and Expected Goals"
+abstract: "120,154 NHL shot attempts from 1,394 games in the 2025-26 season, regular season and playoffs, with rink coordinates, shooter, goalie, shot type, strength and expected goals."
+authors:
+  - name: "PuckAPI"
+    website: "https://puckapi.com"
+    email: "support@puckapi.com"
+date-released: "2026-12-30"
+version: "2025-26"
+url: "https://puckapi.com/data/shot-data"
+repository-artifact: "https://puckapi.com/data/shot-data"
+license-url: "https://puckapi.com/data/shot-data"
+keywords:
+  - hockey
+  - NHL
+  - shots
+  - expected goals
